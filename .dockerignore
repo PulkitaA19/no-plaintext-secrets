@@ -1,0 +1,14 @@
+.git
+.gitignore
+
+.env
+.env*
+*.env
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+.idea/
+*.log
