@@ -1,0 +1,7 @@
+{
+  "app_name": "secrets-backend",
+  "image": "no-plaintext-secrets:v1.0.0",
+  "port": 8000,
+  "aws_region": "ap-south-1",
+  "secret_name": "app/production/backend"
+}
