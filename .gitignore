@@ -1,10 +1,18 @@
+# Python artifacts
 __pycache__/
 *.py[cod]
 *$py.class
 .venv/
 venv/
+
+# Environment and secrets (CRITICAL)
 .env
 .env*.local
+
+# Host runtime manifests and logs
 deploy-state.json
 *.log
+
+# IDE
 .idea/
+.vscode/
